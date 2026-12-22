@@ -1,5 +1,4 @@
 name: "first-workflow"
-
 on:
   push:
   pull_request:
@@ -17,16 +16,15 @@ jobs:
           node-version: 24
 
       - name: install dependencies
-        run: npm ci # or npm install
+        run: npm install
 
       - name: run Eslint in app
         run: npm run lint
 
-      # 👇 Added missing build step
-      - name: build app
+      - name: make  react build
         run: npm run build
-
       - name: create artifacts
+
         uses: actions/upload-artifact@v4
         with:
           name: react-build

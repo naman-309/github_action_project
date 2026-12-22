@@ -1,5 +1,4 @@
 name: "first-workflow"
-
 on:
   push:
   pull_request:
@@ -15,15 +14,14 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
-          cache: "npm"
 
       - name: install dependencies
-        run: npm ci
+        run: npm install
 
       - name: run Eslint in app
         run: npm run lint
 
-      - name: make react build
+      - name: make  react build
         run: npm run build
 
       - name: create artifacts

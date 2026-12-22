@@ -20,3 +20,10 @@ jobs:
 
       - name: run Eslint in app
         run: npm run lint
+
+      - name: create artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: react-build
+          path: /disk
+          retention-days: 7

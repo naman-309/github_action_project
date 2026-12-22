@@ -25,5 +25,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: react-build
-          path: /disk
+          path: /dist
           retention-days: 7

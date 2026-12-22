@@ -17,3 +17,6 @@ jobs:
 
       - name: install dependencies
         run: npm install
+
+      - name: run Eslint in app
+        run: npm run lint
